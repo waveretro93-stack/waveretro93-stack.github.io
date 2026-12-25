@@ -1,0 +1,14 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>DAYZERO</title><link rel="manifest" href="manifest.json"><link rel="icon" href="icon.svg">
+<link rel="stylesheet" href="css/themes.css"><link rel="stylesheet" href="css/style.css"></head>
+<body><header><button data-act="menu" aria-label="Menu">☰</button><h1 id="title"></h1><button data-go="profile" id="me" class="av" aria-label="Profile"></button></header><main id="view">Loading…</main><p id="toast" role="status"></p>
+<nav><div class="logo"><b>D</b>DAYZERO<small>MAKE TODAY COUNT</small></div><button data-go="home"><i>🏠</i>Overview</button><button data-go="journal"><i>📓</i>Journal</button><button data-go="calendar"><i>📅</i>Calendar</button><button data-go="habits"><i>🔁</i>Habits</button><button data-go="insights"><i>📈</i>Insights</button><button data-go="profile"><i>👤</i>Profile &amp; settings</button><p>A fresh page.<br>Every day.</p><small class="ver">DAYZERO 2.0</small></nav>
+<dialog id="editor"><form id="entryForm">
+<input type="hidden" name="id"><label>Title<input name="title" maxlength="120"></label>
+<label>Date<input type="date" name="date" required></label>
+<label>Mood<select name="mood"><option>😄 Happy</option><option>😌 Calm</option><option>⚡ Energised</option><option>🔥 Motivated</option><option>😔 Low</option></select></label>
+<label>Your thoughts<textarea name="text" rows="8" required></textarea></label>
+<button class="main">Save entry</button> <button type="button" id="del" class="danger" data-act="delEntry">Delete</button> <button type="button" data-act="close">Cancel</button></form></dialog>
+<script src="js/storage.js"></script><script src="js/journal.js"></script><script src="js/habits.js"></script><script src="js/calendar.js"></script><script src="js/profile.js"></script><script src="js/app.js"></script>
+</body></html>
