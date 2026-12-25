@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "io.github.waveretro93_stack.twa",
+        "sha256_cert_fingerprints": ["3F:FE:21:66:2D:E3:2C:F8:12:16:FA:60:7F:14:68:23:01:0E:71:A6:B1:3B:4B:9C:2B:1F:D2:F4:8D:4E:26:B3"]
+      }
+    }]
