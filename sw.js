@@ -1,6 +1,6 @@
-const CACHE = 'dayzero-v4';
-const FILES = ['./','index.html','manifest.json','icon.svg','icon-192.png','icon-512.png','css/themes.css','css/style.css',
-  ...['storage','journal','habits','calendar','profile','app'].map(n => `js/${n}.js`)];
+const CACHE = 'dayzero-v5';
+const FILES = ['./','index.html','manifest.json','icon.svg','icon-192.png','icon-512.png','themes.css','style.css',
+  ...['storage','journal','habits','calendar','profile','app'].map(n => `${n}.js`)];
 self.addEventListener('install', e => e.waitUntil(caches.open(CACHE).then(c => c.addAll(FILES))));
 // Network first so your edits show up; cache when offline.
 self.addEventListener('fetch', e => {

@@ -1,0 +1,4 @@
+:root{--bg:#f3f6f4;--card:#fff;--ink:#17231f;--line:#cfdad5;--accent:#17695a;--on:#fff}
+[data-theme=dark]{--bg:#0b0a1a;--card:#15132a;--ink:#f2f0ff;--line:#2b2848;--accent:#6c2bff;--on:#fff;color-scheme:dark}
+[data-theme=ocean]{--bg:#e6f1f7;--card:#fbfdff;--ink:#0e2a3d;--line:#b9d3e2;--accent:#0b6596}
+[data-theme=sunset]{--bg:#fff0ea;--card:#fffaf7;--ink:#3a1d2b;--line:#efccc0;--accent:#a6365f}
